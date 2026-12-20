@@ -1,56 +1,5 @@
 {
   "sent": {
-    "CANLI:94413994:toplam korner|6.5|üst|:2026-12-06T07:36:41.540327+00:00": {
-      "created_at": "2026-12-06T07:36:41.540327+00:00",
-      "source": "CANLI",
-      "match_id": "94413994",
-      "home": "Sydney FC - Melbourne Victory",
-      "kategori": "Toplam Korner",
-      "cizgi": 6.5,
-      "ust_alt": "ÜST",
-      "yontem": null,
-      "settled": true,
-      "telegram_message_id": 1229,
-      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Sydney FC - Melbourne Victory</b>\n🏆 A-League\n⏱ 95' | Skor 2-2\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Korner 6.5 ÜST</b>  |  Güven <b>%66</b>  |  Oran <b>1.40</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
-      "result": "KAYBETTİ",
-      "settled_at": "2026-12-06T23:14:17.713101+00:00",
-      "result_posted": true,
-      "result_edit_unavailable": false
-    },
-    "CANLI:94457724:i̇y toplam gol|1.5|alt|:2026-12-06T07:37:06.334652+00:00": {
-      "created_at": "2026-12-06T07:37:06.334652+00:00",
-      "source": "CANLI",
-      "match_id": "94457724",
-      "home": "Taipower - Taichung Rock",
-      "kategori": "İY Toplam Gol",
-      "cizgi": 1.5,
-      "ust_alt": "ALT",
-      "yontem": null,
-      "settled": true,
-      "telegram_message_id": 1230,
-      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Taipower - Taichung Rock</b>\n🏆 National League\n⏱ 36' | Skor 1-0\n━━━━━━━━━━━━━━\n🎯 <b>İY Toplam Gol 1.5 ALT</b>  |  Güven <b>%65</b>  |  Oran <b>1.44</b>\n🎯 <b>Ev Sahibi Gol 1.5 ÜST</b>  |  Güven <b>%68</b>  |  Oran <b>1.35</b>\n🎯 <b>Toplam Gol 2.5 ÜST</b>  |  Güven <b>%64</b>  |  Oran <b>1.44</b>\n🎯 <b>Maç Sonucu Ev Kazanır</b>  |  Güven <b>%63</b>  |  Oran <b>1.50</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
-      "result": "KAZANDI",
-      "settled_at": "2026-12-06T23:14:17.721111+00:00",
-      "result_posted": true,
-      "result_edit_unavailable": false
-    },
-    "CANLI:94373516:toplam gol|1.5|alt|:2026-12-06T08:06:44.719578+00:00": {
-      "created_at": "2026-12-06T08:06:44.719578+00:00",
-      "source": "CANLI",
-      "match_id": "94373516",
-      "home": "Machida - Okayama",
-      "kategori": "Toplam Gol",
-      "cizgi": 1.5,
-      "ust_alt": "ALT",
-      "yontem": null,
-      "settled": true,
-      "telegram_message_id": 1231,
-      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Machida - Okayama</b>\n🏆 J-League\n⏱ 49' | Skor 0-0\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Gol 1.5 ALT</b>  |  Güven <b>%65</b>  |  Oran <b>1.55</b>\n🎯 <b>Deplasman Gol 0.5 ÜST</b>  |  Güven <b>%63</b>  |  Oran <b>1.50</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
-      "result": "KAYBETTİ",
-      "settled_at": "2026-12-06T23:14:17.760728+00:00",
-      "result_posted": true,
-      "result_edit_unavailable": false
-    },
     "CANLI:94469894:toplam gol|0.5|üst|:2026-12-06T22:50:41.669721+00:00": {
       "created_at": "2026-12-06T22:50:41.669721+00:00",
       "source": "CANLI",
@@ -153,40 +102,6 @@
       "result_posted": true,
       "result_edit_unavailable": false
     },
-    "CANLI:94422956:toplam gol|3.5|alt|piyasa_v1:2026-12-06T07:14:51.889898+00:00": {
-      "created_at": "2026-12-06T07:14:51.889898+00:00",
-      "source": "CANLI",
-      "match_id": "94422956",
-      "home": "Safa Baku - Neftci Baku",
-      "kategori": "Toplam Gol",
-      "cizgi": 3.5,
-      "ust_alt": "ALT",
-      "yontem": "piyasa_v1",
-      "settled": true,
-      "telegram_message_id": 1250,
-      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Safa Baku - Neftci Baku</b>\n🏆 Premyer Liqasi\n⏱ 41' | Skor 0-0\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Gol 3.5 ALT</b>  |  Güven <b>%65</b>  |  Oran <b>1.50</b>\n🎯 <b>Deplasman Gol 2.5 ALT</b>  |  Güven <b>%63</b>  |  Oran <b>1.57</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
-      "result": "KAZANDI",
-      "settled_at": "2026-12-08T04:38:32.759725+00:00",
-      "result_posted": true,
-      "result_edit_unavailable": false
-    },
-    "CANLI:94422956:deplasman gol|2.5|alt|piyasa_v1:2026-12-06T07:14:51.867636+00:00": {
-      "created_at": "2026-12-06T07:14:51.867636+00:00",
-      "source": "CANLI",
-      "match_id": "94422956",
-      "home": "Safa Baku - Neftci Baku",
-      "kategori": "Deplasman Gol",
-      "cizgi": 2.5,
-      "ust_alt": "ALT",
-      "yontem": "piyasa_v1",
-      "settled": true,
-      "telegram_message_id": 1250,
-      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Safa Baku - Neftci Baku</b>\n🏆 Premyer Liqasi\n⏱ 41' | Skor 0-0\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Gol 3.5 ALT</b>  |  Güven <b>%65</b>  |  Oran <b>1.50</b>\n🎯 <b>Deplasman Gol 2.5 ALT</b>  |  Güven <b>%63</b>  |  Oran <b>1.57</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
-      "result": "KAZANDI",
-      "settled_at": "2026-12-08T04:38:32.769535+00:00",
-      "result_posted": true,
-      "result_edit_unavailable": false
-    },
     "CANLI:94469477:maç sonucu||ev kazanır|piyasa_v1:2026-12-06T13:35:20.099723+00:00": {
       "created_at": "2026-12-06T13:35:20.099723+00:00",
       "source": "CANLI",
@@ -201,40 +116,6 @@
       "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Shenavarsazi Qeshm - Havadar SC</b>\n🏆 Azadegan League\n⏱ 90' | Skor 2-1\n━━━━━━━━━━━━━━\n🎯 <b>Maç Sonucu Ev Kazanır</b>  |  Güven <b>%64</b>  |  Oran <b>1.48</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
       "result": "KAZANDI",
       "settled_at": "2026-12-08T04:38:32.779449+00:00",
-      "result_posted": true,
-      "result_edit_unavailable": false
-    },
-    "CANLI:97440420:i̇y toplam gol|1.5|alt|piyasa_v1:2026-12-06T07:24:50.343101+00:00": {
-      "created_at": "2026-12-06T07:24:50.343101+00:00",
-      "source": "CANLI",
-      "match_id": "97440420",
-      "home": "America De Cali - Bucaramanga",
-      "kategori": "İY Toplam Gol",
-      "cizgi": 1.5,
-      "ust_alt": "ALT",
-      "yontem": "piyasa_v1",
-      "settled": true,
-      "telegram_message_id": 1261,
-      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>America De Cali - Bucaramanga</b>\n🏆 Primera Division\n⏱ 20' | Skor 0-0\n━━━━━━━━━━━━━━\n🎯 <b>İY Toplam Gol 1.5 ALT</b>  |  Güven <b>%68</b>  |  Oran <b>1.40</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
-      "result": "KAZANDI",
-      "settled_at": "2026-12-10T04:32:17.995824+00:00",
-      "result_posted": true,
-      "result_edit_unavailable": false
-    },
-    "CANLI:97440421:i̇y toplam gol|1.5|alt|piyasa_v1:2026-12-06T07:24:52.843187+00:00": {
-      "created_at": "2026-12-06T07:24:52.843187+00:00",
-      "source": "CANLI",
-      "match_id": "97440421",
-      "home": "Millonarios - Dep. Cali",
-      "kategori": "İY Toplam Gol",
-      "cizgi": 1.5,
-      "ust_alt": "ALT",
-      "yontem": "piyasa_v1",
-      "settled": true,
-      "telegram_message_id": 1262,
-      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Millonarios - Dep. Cali</b>\n🏆 Primera Division\n⏱ 20' | Skor 1-0\n━━━━━━━━━━━━━━\n🎯 <b>İY Toplam Gol 1.5 ALT</b>  |  Güven <b>%68</b>  |  Oran <b>1.40</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
-      "result": "KAYBETTİ",
-      "settled_at": "2026-12-10T04:32:18.003421+00:00",
       "result_posted": true,
       "result_edit_unavailable": false
     },
@@ -4910,7 +4791,8 @@
       "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Once Caldas - America De Cali</b>\n🏆 Colombia Cup\n⏱ 35' | Skor 0-0\n━━━━━━━━━━━━━━\n🎯 <b>İY Toplam Gol 0.5 ÜST</b>  |  Güven <b>%65</b>  |  Oran <b>1.41</b>\n🎯 <b>Deplasman Gol 1.5 ALT</b>  |  Güven <b>%70</b>  |  Oran <b>1.35</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
       "result": "KAZANDI",
       "settled_at": "2026-12-20T02:19:25.100651+00:00",
-      "result_posted": true
+      "result_posted": true,
+      "result_edit_unavailable": false
     },
     "CANLI:97487715:deplasman gol|1.5|alt|piyasa_v1:2026-12-17T21:44:58.39843+00:00": {
       "created_at": "2026-12-17T21:44:58.39843+00:00",
@@ -4921,9 +4803,12 @@
       "cizgi": 1.5,
       "ust_alt": "ALT",
       "yontem": "piyasa_v1",
-      "settled": false,
+      "settled": true,
       "telegram_message_id": 1453,
-      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Once Caldas - America De Cali</b>\n🏆 Colombia Cup\n⏱ 35' | Skor 0-0\n━━━━━━━━━━━━━━\n🎯 <b>İY Toplam Gol 0.5 ÜST</b>  |  Güven <b>%65</b>  |  Oran <b>1.41</b>\n🎯 <b>Deplasman Gol 1.5 ALT</b>  |  Güven <b>%70</b>  |  Oran <b>1.35</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>"
+      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Once Caldas - America De Cali</b>\n🏆 Colombia Cup\n⏱ 35' | Skor 0-0\n━━━━━━━━━━━━━━\n🎯 <b>İY Toplam Gol 0.5 ÜST</b>  |  Güven <b>%65</b>  |  Oran <b>1.41</b>\n🎯 <b>Deplasman Gol 1.5 ALT</b>  |  Güven <b>%70</b>  |  Oran <b>1.35</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
+      "result": "KAZANDI",
+      "settled_at": "2026-12-20T08:26:08.202280+00:00",
+      "result_posted": true
     },
     "CANLI:97508744:toplam gol|1.5|üst|piyasa_v1:2026-12-17T22:04:57.832224+00:00": {
       "created_at": "2026-12-17T22:04:57.832224+00:00",
@@ -4939,7 +4824,8 @@
       "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>River Plate - Belgrano</b>\n🏆 Trofeo De Campeones\n⏱ 45' | Skor 1-0\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Gol 1.5 ÜST</b>  |  Güven <b>%64</b>  |  Oran <b>1.44</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
       "result": "KAZANDI",
       "settled_at": "2026-12-20T02:19:25.105586+00:00",
-      "result_posted": true
+      "result_posted": true,
+      "result_edit_unavailable": false
     },
     "CANLI:94468268:i̇y toplam gol|1.5|alt|:2026-12-19T23:19:02.115212+00:00": {
       "created_at": "2026-12-19T23:19:02.115212+00:00",
@@ -4955,7 +4841,8 @@
       "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Grenades - All Saints Utd.</b>\n🏆 Abfa Premier League\n⏱ 30' | Skor 0-0\n━━━━━━━━━━━━━━\n🎯 <b>İY Toplam Gol 1.5 ALT</b>  |  Güven <b>%66</b>  |  Oran <b>1.57</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
       "result": "KAYBETTİ",
       "settled_at": "2026-12-20T02:19:25.109995+00:00",
-      "result_posted": true
+      "result_posted": true,
+      "result_edit_unavailable": false
     },
     "CANLI:97505410:deplasman gol|1.5|alt|piyasa_v1:2026-12-18T00:04:47.920451+00:00": {
       "created_at": "2026-12-18T00:04:47.920451+00:00",
@@ -4979,9 +4866,12 @@
       "cizgi": 1.5,
       "ust_alt": "ALT",
       "yontem": "piyasa_v1",
-      "settled": false,
+      "settled": true,
       "telegram_message_id": 1456,
-      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>FAS - Inter F.A</b>\n🏆 Primera Division\n⏱ 48' | Skor 0-0\n━━━━━━━━━━━━━━\n🎯 <b>Deplasman Gol 1.5 ALT</b>  |  Güven <b>%68</b>  |  Oran <b>1.40</b>\n🎯 <b>İY Toplam Gol 1.5 ALT</b>  |  Güven <b>%68</b>  |  Oran <b>1.40</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>"
+      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>FAS - Inter F.A</b>\n🏆 Primera Division\n⏱ 48' | Skor 0-0\n━━━━━━━━━━━━━━\n🎯 <b>Deplasman Gol 1.5 ALT</b>  |  Güven <b>%68</b>  |  Oran <b>1.40</b>\n🎯 <b>İY Toplam Gol 1.5 ALT</b>  |  Güven <b>%68</b>  |  Oran <b>1.40</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
+      "result": "KAZANDI",
+      "settled_at": "2026-12-20T08:26:08.281581+00:00",
+      "result_posted": true
     },
     "CANLI:94465458:toplam gol|4.5|alt|:2026-12-20T01:55:04.540264+00:00": {
       "created_at": "2026-12-20T01:55:04.540264+00:00",
@@ -4992,9 +4882,12 @@
       "cizgi": 4.5,
       "ust_alt": "ALT",
       "yontem": null,
-      "settled": false,
+      "settled": true,
       "telegram_message_id": 1457,
-      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Caiquetio - Britannia</b>\n🏆 Division di Honor\n⏱ 93' | Skor 3-2\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Gol 4.5 ALT</b>  |  Güven <b>%64</b>  |  Oran <b>1.50</b>\n🎯 <b>Maç Sonucu Deplasman Kazanır</b>  |  Güven <b>%64</b>  |  Oran <b>1.42</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>"
+      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Caiquetio - Britannia</b>\n🏆 Division di Honor\n⏱ 93' | Skor 3-2\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Gol 4.5 ALT</b>  |  Güven <b>%64</b>  |  Oran <b>1.50</b>\n🎯 <b>Maç Sonucu Deplasman Kazanır</b>  |  Güven <b>%64</b>  |  Oran <b>1.42</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
+      "result": "KAYBETTİ",
+      "settled_at": "2026-12-20T08:26:08.313897+00:00",
+      "result_posted": true
     },
     "CANLI:94465458:maç sonucu||deplasman kazanır|piyasa_v1:2026-12-18T18:34:49.199496+00:00": {
       "created_at": "2026-12-18T18:34:49.199496+00:00",
@@ -5005,9 +4898,12 @@
       "cizgi": 0,
       "ust_alt": "Deplasman Kazanır",
       "yontem": "piyasa_v1",
-      "settled": false,
+      "settled": true,
       "telegram_message_id": 1457,
-      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Caiquetio - Britannia</b>\n🏆 Division di Honor\n⏱ 93' | Skor 3-2\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Gol 4.5 ALT</b>  |  Güven <b>%64</b>  |  Oran <b>1.50</b>\n🎯 <b>Maç Sonucu Deplasman Kazanır</b>  |  Güven <b>%64</b>  |  Oran <b>1.42</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>"
+      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Caiquetio - Britannia</b>\n🏆 Division di Honor\n⏱ 93' | Skor 3-2\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Gol 4.5 ALT</b>  |  Güven <b>%64</b>  |  Oran <b>1.50</b>\n🎯 <b>Maç Sonucu Deplasman Kazanır</b>  |  Güven <b>%64</b>  |  Oran <b>1.42</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
+      "result": "KAYBETTİ",
+      "settled_at": "2026-12-20T08:26:08.342733+00:00",
+      "result_posted": true
     },
     "CANLI:94473961:toplam gol|1.5|üst|:2026-12-20T02:06:29.074673+00:00": {
       "created_at": "2026-12-20T02:06:29.074673+00:00",
@@ -5018,9 +4914,12 @@
       "cizgi": 1.5,
       "ust_alt": "ÜST",
       "yontem": null,
-      "settled": false,
+      "settled": true,
       "telegram_message_id": 1458,
-      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Managua FC - Esteli</b>\n🏆 1a Division\n⏱ 63' | Skor 1-1\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Gol 1.5 ÜST</b>  |  Güven <b>%64</b>  |  Oran <b>1.36</b>\n🎯 <b>Deplasman Gol 1.5 ALT</b>  |  Güven <b>%64</b>  |  Oran <b>1.46</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>"
+      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Managua FC - Esteli</b>\n🏆 1a Division\n⏱ 63' | Skor 1-1\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Gol 1.5 ÜST</b>  |  Güven <b>%64</b>  |  Oran <b>1.36</b>\n🎯 <b>Deplasman Gol 1.5 ALT</b>  |  Güven <b>%64</b>  |  Oran <b>1.46</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
+      "result": "KAZANDI",
+      "settled_at": "2026-12-20T08:26:08.351733+00:00",
+      "result_posted": true
     },
     "CANLI:94473961:deplasman gol|1.5|alt|piyasa_v1:2026-12-19T02:04:55.470587+00:00": {
       "created_at": "2026-12-19T02:04:55.470587+00:00",
@@ -5031,19 +4930,100 @@
       "cizgi": 1.5,
       "ust_alt": "ALT",
       "yontem": "piyasa_v1",
-      "settled": false,
+      "settled": true,
       "telegram_message_id": 1458,
-      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Managua FC - Esteli</b>\n🏆 1a Division\n⏱ 63' | Skor 1-1\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Gol 1.5 ÜST</b>  |  Güven <b>%64</b>  |  Oran <b>1.36</b>\n🎯 <b>Deplasman Gol 1.5 ALT</b>  |  Güven <b>%64</b>  |  Oran <b>1.46</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>"
+      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Managua FC - Esteli</b>\n🏆 1a Division\n⏱ 63' | Skor 1-1\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Gol 1.5 ÜST</b>  |  Güven <b>%64</b>  |  Oran <b>1.36</b>\n🎯 <b>Deplasman Gol 1.5 ALT</b>  |  Güven <b>%64</b>  |  Oran <b>1.46</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
+      "result": "KAYBETTİ",
+      "settled_at": "2026-12-20T08:26:08.360838+00:00",
+      "result_posted": true
+    },
+    "CANLI:94414005:i̇y toplam gol|1.5|alt|:2026-12-20T08:10:06.987805+00:00": {
+      "created_at": "2026-12-20T08:10:06.987805+00:00",
+      "source": "CANLI",
+      "match_id": "94414005",
+      "home": "Adelaide United - Newcastle Jets",
+      "kategori": "İY Toplam Gol",
+      "cizgi": 1.5,
+      "ust_alt": "ALT",
+      "yontem": null,
+      "settled": false,
+      "telegram_message_id": 1460,
+      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Adelaide United - Newcastle Jets</b>\n🏆 A-League\n⏱ 26' | Skor 0-0\n━━━━━━━━━━━━━━\n🎯 <b>İY Toplam Gol 1.5 ALT</b>  |  Güven <b>%65</b>  |  Oran <b>1.57</b>\n🎯 <b>Toplam Gol 2.5 ÜST</b>  |  Güven <b>%64</b>  |  Oran <b>1.44</b>\n🎯 <b>2Y Toplam Gol 2.5 ALT</b>  |  Güven <b>%70</b>  |  Oran <b>1.40</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>"
+    },
+    "CANLI:94414005:toplam gol|2.5|üst|piyasa_v1:2026-12-13T02:45:18.368572+00:00": {
+      "created_at": "2026-12-13T02:45:18.368572+00:00",
+      "source": "CANLI",
+      "match_id": "94414005",
+      "home": "Adelaide United - Newcastle Jets",
+      "kategori": "Toplam Gol",
+      "cizgi": 2.5,
+      "ust_alt": "ÜST",
+      "yontem": "piyasa_v1",
+      "settled": false,
+      "telegram_message_id": 1460,
+      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Adelaide United - Newcastle Jets</b>\n🏆 A-League\n⏱ 26' | Skor 0-0\n━━━━━━━━━━━━━━\n🎯 <b>İY Toplam Gol 1.5 ALT</b>  |  Güven <b>%65</b>  |  Oran <b>1.57</b>\n🎯 <b>Toplam Gol 2.5 ÜST</b>  |  Güven <b>%64</b>  |  Oran <b>1.44</b>\n🎯 <b>2Y Toplam Gol 2.5 ALT</b>  |  Güven <b>%70</b>  |  Oran <b>1.40</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>"
+    },
+    "CANLI:94414005:2y toplam gol|2.5|alt|piyasa_v1:2026-12-13T02:45:18.336269+00:00": {
+      "created_at": "2026-12-13T02:45:18.336269+00:00",
+      "source": "CANLI",
+      "match_id": "94414005",
+      "home": "Adelaide United - Newcastle Jets",
+      "kategori": "2Y Toplam Gol",
+      "cizgi": 2.5,
+      "ust_alt": "ALT",
+      "yontem": "piyasa_v1",
+      "settled": false,
+      "telegram_message_id": 1460,
+      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Adelaide United - Newcastle Jets</b>\n🏆 A-League\n⏱ 26' | Skor 0-0\n━━━━━━━━━━━━━━\n🎯 <b>İY Toplam Gol 1.5 ALT</b>  |  Güven <b>%65</b>  |  Oran <b>1.57</b>\n🎯 <b>Toplam Gol 2.5 ÜST</b>  |  Güven <b>%64</b>  |  Oran <b>1.44</b>\n🎯 <b>2Y Toplam Gol 2.5 ALT</b>  |  Güven <b>%70</b>  |  Oran <b>1.40</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>"
+    },
+    "CANLI:94429052:toplam gol|2.5|alt|:2026-12-20T08:20:13.149428+00:00": {
+      "created_at": "2026-12-20T08:20:13.149428+00:00",
+      "source": "CANLI",
+      "match_id": "94429052",
+      "home": "Hong Kong Rangers - Tai Po",
+      "kategori": "Toplam Gol",
+      "cizgi": 2.5,
+      "ust_alt": "ALT",
+      "yontem": null,
+      "settled": false,
+      "telegram_message_id": 1461,
+      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Hong Kong Rangers - Tai Po</b>\n🏆 Hkfa 1st Division\n⏱ 65' | Skor 1-0\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Gol 2.5 ALT</b>  |  Güven <b>%64</b>  |  Oran <b>1.50</b>\n🎯 <b>2Y Toplam Gol 1.5 ÜST</b>  |  Güven <b>%63</b>  |  Oran <b>1.44</b>\n🎯 <b>Deplasman Gol 2.5 ALT</b>  |  Güven <b>%63</b>  |  Oran <b>1.55</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>"
+    },
+    "CANLI:94429052:2y toplam gol|1.5|üst|piyasa_v1:2026-12-19T06:15:22.657249+00:00": {
+      "created_at": "2026-12-19T06:15:22.657249+00:00",
+      "source": "CANLI",
+      "match_id": "94429052",
+      "home": "Hong Kong Rangers - Tai Po",
+      "kategori": "2Y Toplam Gol",
+      "cizgi": 1.5,
+      "ust_alt": "ÜST",
+      "yontem": "piyasa_v1",
+      "settled": false,
+      "telegram_message_id": 1461,
+      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Hong Kong Rangers - Tai Po</b>\n🏆 Hkfa 1st Division\n⏱ 65' | Skor 1-0\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Gol 2.5 ALT</b>  |  Güven <b>%64</b>  |  Oran <b>1.50</b>\n🎯 <b>2Y Toplam Gol 1.5 ÜST</b>  |  Güven <b>%63</b>  |  Oran <b>1.44</b>\n🎯 <b>Deplasman Gol 2.5 ALT</b>  |  Güven <b>%63</b>  |  Oran <b>1.55</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>"
+    },
+    "CANLI:94429052:deplasman gol|2.5|alt|piyasa_v1:2026-12-19T06:15:22.634516+00:00": {
+      "created_at": "2026-12-19T06:15:22.634516+00:00",
+      "source": "CANLI",
+      "match_id": "94429052",
+      "home": "Hong Kong Rangers - Tai Po",
+      "kategori": "Deplasman Gol",
+      "cizgi": 2.5,
+      "ust_alt": "ALT",
+      "yontem": "piyasa_v1",
+      "settled": false,
+      "telegram_message_id": 1461,
+      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Hong Kong Rangers - Tai Po</b>\n🏆 Hkfa 1st Division\n⏱ 65' | Skor 1-0\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Gol 2.5 ALT</b>  |  Güven <b>%64</b>  |  Oran <b>1.50</b>\n🎯 <b>2Y Toplam Gol 1.5 ÜST</b>  |  Güven <b>%63</b>  |  Oran <b>1.44</b>\n🎯 <b>Deplasman Gol 2.5 ALT</b>  |  Güven <b>%63</b>  |  Oran <b>1.55</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>"
     }
   },
-  "last_run": "2026-12-20T02:19:41.260112+00:00",
+  "last_run": "2026-12-20T08:26:24.117057+00:00",
   "last_counts": {
     "live": 6,
     "prematch": 0,
-    "sent_messages": 3,
+    "sent_messages": 2,
     "sent_predictions": 6,
-    "queued_matches": 3,
-    "settled_predictions": 3
+    "queued_matches": 2,
+    "settled_predictions": 6
   },
-  "last_live_report_at": "2026-12-19T23:35:19.555387+00:00"
+  "last_live_report_at": "2026-12-20T08:26:10.784909+00:00"
 }
