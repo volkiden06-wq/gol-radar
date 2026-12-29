@@ -102,23 +102,6 @@
       "result_posted": true,
       "result_edit_unavailable": false
     },
-    "CANLI:94449004:toplam gol|2.5|üst|piyasa_v1:2026-12-15T07:25:06.699416+00:00": {
-      "created_at": "2026-12-15T07:25:06.699416+00:00",
-      "source": "CANLI",
-      "match_id": "94449004",
-      "home": "Sabail - Baku Sporting",
-      "kategori": "Toplam Gol",
-      "cizgi": 2.5,
-      "ust_alt": "ÜST",
-      "yontem": "piyasa_v1",
-      "settled": true,
-      "telegram_message_id": 1311,
-      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Sabail - Baku Sporting</b>\n🏆 Birinci Dasta\n⏱ 19' | Skor 1-0\n━━━━━━━━━━━━━━\n🎯 <b>İY Toplam Gol 1.5 ÜST</b>  |  Güven <b>%71</b>  |  Oran <b>1.40</b>\n🎯 <b>Toplam Gol 2.5 ÜST</b>  |  Güven <b>%62</b>  |  Oran <b>1.50</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
-      "result": "KAZANDI",
-      "settled_at": "2026-12-16T22:24:42.388620+00:00",
-      "result_posted": true,
-      "result_edit_unavailable": false
-    },
     "CANLI:94448682:toplam gol|3.5|alt|:2026-12-16T14:47:02.685906+00:00": {
       "created_at": "2026-12-16T14:47:02.685906+00:00",
       "source": "CANLI",
@@ -1479,23 +1462,6 @@
       "result_posted": true,
       "result_edit_unavailable": false
     },
-    "CANLI:94373536:toplam gol|3.5|alt|piyasa_v1:2026-12-15T09:54:51.89992+00:00": {
-      "created_at": "2026-12-15T09:54:51.89992+00:00",
-      "source": "CANLI",
-      "match_id": "94373536",
-      "home": "Gamba Osaka - Machida",
-      "kategori": "Toplam Gol",
-      "cizgi": 3.5,
-      "ust_alt": "ALT",
-      "yontem": "piyasa_v1",
-      "settled": true,
-      "telegram_message_id": 1392,
-      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Gamba Osaka - Machida</b>\n🏆 J-League\n⏱ 45' | Skor 0-0\n━━━━━━━━━━━━━━\n🎯 <b>İY Toplam Gol 0.5 ALT</b>  |  Güven <b>%65</b>  |  Oran <b>1.53</b>\n🎯 <b>Toplam Gol 3.5 ALT</b>  |  Güven <b>%71</b>  |  Oran <b>1.36</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
-      "result": "KAZANDI",
-      "settled_at": "2026-12-19T13:38:34.676519+00:00",
-      "result_posted": true,
-      "result_edit_unavailable": false
-    },
     "CANLI:94373537:toplam gol|3.5|alt|:2026-12-19T07:42:04.492704+00:00": {
       "created_at": "2026-12-19T07:42:04.492704+00:00",
       "source": "CANLI",
@@ -1510,23 +1476,6 @@
       "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Kashima Antlers - Verdy</b>\n🏆 J-League\n⏱ 88' | Skor 2-1\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Gol 3.5 ALT</b>  |  Güven <b>%62</b>  |  Oran <b>1.52</b>\n🎯 <b>Maç Sonucu Ev Kazanır</b>  |  Güven <b>%63</b>  |  Oran <b>1.55</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
       "result": "KAZANDI",
       "settled_at": "2026-12-19T13:38:34.679428+00:00",
-      "result_posted": true,
-      "result_edit_unavailable": false
-    },
-    "CANLI:94373537:maç sonucu||ev kazanır|piyasa_v1:2026-12-15T09:54:48.407061+00:00": {
-      "created_at": "2026-12-15T09:54:48.407061+00:00",
-      "source": "CANLI",
-      "match_id": "94373537",
-      "home": "Kashima Antlers - Verdy",
-      "kategori": "Maç Sonucu",
-      "cizgi": 0,
-      "ust_alt": "Ev Kazanır",
-      "yontem": "piyasa_v1",
-      "settled": true,
-      "telegram_message_id": 1393,
-      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Kashima Antlers - Verdy</b>\n🏆 J-League\n⏱ 88' | Skor 2-1\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Gol 3.5 ALT</b>  |  Güven <b>%62</b>  |  Oran <b>1.52</b>\n🎯 <b>Maç Sonucu Ev Kazanır</b>  |  Güven <b>%63</b>  |  Oran <b>1.55</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
-      "result": "KAZANDI",
-      "settled_at": "2026-12-19T13:38:34.682363+00:00",
       "result_posted": true,
       "result_edit_unavailable": false
     },
@@ -1714,23 +1663,6 @@
       "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Red Arrows - Singida Black Stars</b>\n🏆 CAF Confederations Cup\n⏱ 38' | Skor 0-1\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Gol 1.5 ÜST</b>  |  Güven <b>%64</b>  |  Oran <b>1.43</b>\n🎯 <b>2Y Toplam Gol 1.5 ALT</b>  |  Güven <b>%69</b>  |  Oran <b>1.36</b>\n🎯 <b>Toplam Korner 7.5 ÜST</b>  |  Güven <b>%66</b>  |  Oran <b>1.44</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
       "result": "KAZANDI",
       "settled_at": "2026-12-19T17:53:56.967176+00:00",
-      "result_posted": true,
-      "result_edit_unavailable": false
-    },
-    "CANLI:94424773:toplam gol|3.5|alt|piyasa_v1:2026-12-15T10:45:08.761033+00:00": {
-      "created_at": "2026-12-15T10:45:08.761033+00:00",
-      "source": "CANLI",
-      "match_id": "94424773",
-      "home": "Anorthosis - Apollon",
-      "kategori": "Toplam Gol",
-      "cizgi": 3.5,
-      "ust_alt": "ALT",
-      "yontem": "piyasa_v1",
-      "settled": true,
-      "telegram_message_id": 1426,
-      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Anorthosis - Apollon</b>\n🏆 1-division\n⏱ 45' | Skor 1-0\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Gol 3.5 ALT</b>  |  Güven <b>%71</b>  |  Oran <b>1.36</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
-      "result": "KAZANDI",
-      "settled_at": "2026-12-19T20:43:36.885695+00:00",
       "result_posted": true,
       "result_edit_unavailable": false
     },
@@ -2530,23 +2462,6 @@
       "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>Hong Kong Rangers - Tai Po</b>\n🏆 Hkfa 1st Division\n⏱ 65' | Skor 1-0\n━━━━━━━━━━━━━━\n🎯 <b>Toplam Gol 2.5 ALT</b>  |  Güven <b>%64</b>  |  Oran <b>1.50</b>\n🎯 <b>2Y Toplam Gol 1.5 ÜST</b>  |  Güven <b>%63</b>  |  Oran <b>1.44</b>\n🎯 <b>Deplasman Gol 2.5 ALT</b>  |  Güven <b>%63</b>  |  Oran <b>1.55</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
       "result": "KAZANDI",
       "settled_at": "2026-12-20T14:43:18.091400+00:00",
-      "result_posted": true,
-      "result_edit_unavailable": false
-    },
-    "CANLI:94424771:maç sonucu||ev kazanır|piyasa_v1:2026-12-15T10:45:14.279806+00:00": {
-      "created_at": "2026-12-15T10:45:14.279806+00:00",
-      "source": "CANLI",
-      "match_id": "94424771",
-      "home": "AEK Larnaca - Nea Salamis",
-      "kategori": "Maç Sonucu",
-      "cizgi": 0,
-      "ust_alt": "Ev Kazanır",
-      "yontem": "piyasa_v1",
-      "settled": true,
-      "telegram_message_id": 1474,
-      "telegram_message_text": "<b>🔴 CANLI MAÇ SİNYALİ</b>\n⚽ <b>AEK Larnaca - Nea Salamis</b>\n🏆 1-division\n⏱ 85' | Skor 4-0\n━━━━━━━━━━━━━━\n🎯 <b>Maç Sonucu Ev Kazanır</b>  |  Güven <b>%70</b>  |  Oran <b>1.36</b>\n━━━━━━━━━━━━━━\n<i>(Verilen tahminler analiz sonucudur. Yatırım tavsiyesi değildir.)</i>",
-      "result": "KAZANDI",
-      "settled_at": "2026-12-20T18:52:50.375070+00:00",
       "result_posted": true,
       "result_edit_unavailable": false
     },
@@ -7167,7 +7082,7 @@
       "result_edit_unavailable": false
     }
   },
-  "last_run": "2026-12-29T03:15:46.053160+00:00",
+  "last_run": "2026-12-29T11:13:16.416881+00:00",
   "last_counts": {
     "live": 0,
     "prematch": 0,
@@ -7176,5 +7091,5 @@
     "queued_matches": 0,
     "settled_predictions": 0
   },
-  "last_live_report_at": "2026-12-29T03:15:45.013500+00:00"
+  "last_live_report_at": "2026-12-29T11:13:15.518038+00:00"
 }
